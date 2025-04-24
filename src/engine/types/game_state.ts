@@ -1,0 +1,1 @@
+export type GameState = "UNFINISHED" | "WHITE" | "BLACK";

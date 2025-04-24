@@ -1,0 +1,1 @@
+export type PieceType = 'pawn' | 'horse' | 'bishop' | 'rook' | 'queen' | 'king';
